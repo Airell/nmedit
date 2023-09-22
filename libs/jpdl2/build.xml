@@ -36,7 +36,7 @@
                 destdir="${api_root}" author="true" version="true" use="true" windowtitle="JPDL2">
 	      <classpath>
 	        <pathelement path="."/>
-	        <pathelement location="../java_depencies/commons-logging/commons-logging.jar"/>
+	        <pathelement location="../java_dependencies/commons-logging/commons-logging.jar"/>
 	      </classpath>
 
 	    <packageset dir="src" defaultexcludes="yes">  <!--
@@ -64,7 +64,7 @@
     <javac srcdir="${src}" destdir="${build}" debug="true">
         <classpath>
           <pathelement path="."/>
-          <pathelement location="../java_depencies/commons-logging/commons-logging.jar"/>
+          <pathelement location="../java_dependencies/commons-logging/commons-logging.jar"/>
         </classpath>
     </javac>
     <copy todir="${build}">

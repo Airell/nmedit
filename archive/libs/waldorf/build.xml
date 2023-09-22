@@ -20,8 +20,8 @@
         <pathelement location="../jpdl/dist/lib/jpdl.jar"/>
         <pathelement location="../jtheme/dist/lib/jtheme.jar"/>
         <pathelement location="../nmutils/dist/lib/nmutils.jar"/>
-        <pathelement location="../java_depencies/jdom/jdom.jar"/>
-        <pathelement location="../java_depencies/sac/sac.jar"/>
+        <pathelement location="../java_dependencies/jdom/jdom.jar"/>
+        <pathelement location="../java_dependencies/sac/sac.jar"/>
       </classpath>
 	</javac>
   </target>

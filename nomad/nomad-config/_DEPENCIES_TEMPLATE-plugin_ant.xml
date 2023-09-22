@@ -10,7 +10,7 @@
     <!-- the base path -->
     <property name="base-path" value="../../"/>
     <!-- the path to the referenced project -->
-    <property name="build-path" value="${base-path}/libs/java_depencies/TEMPLATE/"/>
+    <property name="build-path" value="${base-path}/libs/java_dependencies/TEMPLATE/"/>
     <!-- name of the plugin folder -->
     <property name="plugin-name" value="net.sf.nmedit.TEMPLATE" />
     <!-- path to the plugin folder -->

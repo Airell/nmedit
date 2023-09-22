@@ -1,0 +1,82 @@
+JPF Application boot failed.
+Thu Sep 21 13:19:48 PDT 2023
+
+-----------------------------------------------
+Exception details.
+
+Class: java.lang.Exception
+Message: can't initialize application
+
+Stack trace:
+
+org.java.plugin.boot.Boot.initApplication(Boot.java:540)
+org.java.plugin.boot.Boot.boot(Boot.java:343)
+org.java.plugin.boot.Boot.main(Boot.java:243)
+
+-----------------------------------------------
+System properties:
+
+apple.awt.application.name=Boot
+file.encoding=UTF-8
+file.separator=/
+java.class.path=nomad.jar
+java.class.version=65.0
+java.home=/opt/homebrew/Cellar/openjdk/21/libexec/openjdk.jdk/Contents/Home
+java.io.tmpdir=/var/folders/nv/9kglsqwd0d5dsc2g2glry3nr0000gn/T/
+java.library.path=/Users/jdd/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.
+java.runtime.name=OpenJDK Runtime Environment
+java.runtime.version=21
+java.specification.name=Java Platform API Specification
+java.specification.vendor=Oracle Corporation
+java.specification.version=21
+java.vendor=Homebrew
+java.vendor.url=https://github.com/Homebrew/homebrew-core/issues
+java.vendor.url.bug=https://github.com/Homebrew/homebrew-core/issues
+java.vendor.version=Homebrew
+java.version=21
+java.version.date=2023-09-19
+java.vm.compressedOopsMode=Zero based
+java.vm.info=mixed mode, sharing
+java.vm.name=OpenJDK 64-Bit Server VM
+java.vm.specification.name=Java Virtual Machine Specification
+java.vm.specification.vendor=Oracle Corporation
+java.vm.specification.version=21
+java.vm.vendor=Homebrew
+java.vm.version=21
+jdk.debug=release
+jpf.boot.mode=shell
+line.separator=
+
+log4j.configuration=file:/Volumes/Source/git-work-trees/nmedit/nomad/nomad-source/log4j.properties
+native.encoding=UTF-8
+org.java.plugin.jpf-version=1.5.1
+os.arch=aarch64
+os.name=Mac OS X
+os.version=13.3.1
+path.separator=:
+stderr.encoding=UTF-8
+stdout.encoding=UTF-8
+sun.arch.data.model=64
+sun.awt.enableExtraMouseButtons=true
+sun.boot.library.path=/opt/homebrew/Cellar/openjdk/21/libexec/openjdk.jdk/Contents/Home/lib
+sun.cpu.endian=little
+sun.io.unicode.encoding=UnicodeBig
+sun.java.command=nomad.jar
+sun.java.launcher=SUN_STANDARD
+sun.jnu.encoding=UTF-8
+sun.management.compiler=HotSpot 64-Bit Tiered Compilers
+user.country=US
+user.dir=/Volumes/Source/git-work-trees/nmedit/nomad/nomad-source
+user.home=/Users/jdd
+user.language=en
+user.name=jdd
+user.timezone=America/Los_Angeles
+
+-----------------------------------------------
+Runtime info:
+
+Memory TOTAL / FREE / MAX: 270532608 / 252891224 / 4294967296
+Available processors: 8
+System class loader: jdk.internal.loader.ClassLoaders$AppClassLoader@3d71d552
+Thread context class loader: jdk.internal.loader.ClassLoaders$AppClassLoader@3d71d552
+Security manager: null

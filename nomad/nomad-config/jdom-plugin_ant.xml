@@ -4,7 +4,7 @@
     <!-- the base path -->
     <property name="base-path" value="../../"/>
     <!-- the path to the referenced project -->
-    <property name="build-path" value="${base-path}/libs/java_depencies/jdom/"/>
+    <property name="build-path" value="${base-path}/libs/java_dependencies/jdom/"/>
     <!-- name of the plugin folder -->
     <property name="plugin-name" value="org.jdom" />
     <!-- path to the plugin folder -->
