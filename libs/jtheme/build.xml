@@ -15,25 +15,25 @@
         <pathelement path="."/>
         <pathelement location="../jpatch/dist/lib/jpatch.jar"/>
         <pathelement location="../nmutils/dist/lib/nmutils.jar"/>
-        <pathelement location="../java_depencies/cssparser/cssparser.jar"/>
-        <pathelement location="../java_depencies/jdom/jdom.jar"/>
-        <pathelement location="../java_depencies/sac/sac.jar"/>
+        <pathelement location="../java_dependencies/cssparser/cssparser.jar"/>
+        <pathelement location="../java_dependencies/jdom/jdom.jar"/>
+        <pathelement location="../java_dependencies/sac/sac.jar"/>
         
-        <pathelement location="../java_depencies/commons-logging/commons-logging.jar"/>
+        <pathelement location="../java_dependencies/commons-logging/commons-logging.jar"/>
 
-      	<pathelement location="../java_depencies/jdom/jdom.jar"/>
+      	<pathelement location="../java_dependencies/jdom/jdom.jar"/>
       	
-      	<pathelement location="../java_depencies/batik/batik-transcoder.jar"/>
-        <pathelement location="../java_depencies/batik/batik-dom.jar"/>
-        <pathelement location="../java_depencies/batik/batik-css.jar"/>
-        <pathelement location="../java_depencies/batik/batik-parser.jar"/>
-        <pathelement location="../java_depencies/batik/batik-svg-dom.jar"/>
-        <pathelement location="../java_depencies/batik/batik-svggen.jar"/>
-        <pathelement location="../java_depencies/batik/batik-util.jar"/>
-        <pathelement location="../java_depencies/batik/batik-xml.jar"/>
-        <pathelement location="../java_depencies/batik/batik-ext.jar"/>
-        <pathelement location="../java_depencies/batik/batik-gvt.jar"/>
-        <pathelement location="../java_depencies/batik/batik-rasterizer.jar"/>
+      	<pathelement location="../java_dependencies/batik/batik-transcoder.jar"/>
+        <pathelement location="../java_dependencies/batik/batik-dom.jar"/>
+        <pathelement location="../java_dependencies/batik/batik-css.jar"/>
+        <pathelement location="../java_dependencies/batik/batik-parser.jar"/>
+        <pathelement location="../java_dependencies/batik/batik-svg-dom.jar"/>
+        <pathelement location="../java_dependencies/batik/batik-svggen.jar"/>
+        <pathelement location="../java_dependencies/batik/batik-util.jar"/>
+        <pathelement location="../java_dependencies/batik/batik-xml.jar"/>
+        <pathelement location="../java_dependencies/batik/batik-ext.jar"/>
+        <pathelement location="../java_dependencies/batik/batik-gvt.jar"/>
+        <pathelement location="../java_dependencies/batik/batik-rasterizer.jar"/>
       </classpath>
 	</javac>
 	<copy todir="${build}">

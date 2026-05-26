@@ -4,7 +4,7 @@
     <!-- the base path -->
     <property name="base-path" value="../../"/>
     <!-- the path to the referenced project -->
-    <property name="build-path" value="${base-path}/libs/java_depencies/coremidi4j/"/>
+    <property name="build-path" value="${base-path}/libs/java_dependencies/coremidi4j/"/>
     <!-- path to the plugin folder -->
     <property name="target-path" value="${base-path}/nomad/nomad-source/libs" />
 

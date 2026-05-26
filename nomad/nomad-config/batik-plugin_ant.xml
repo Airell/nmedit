@@ -4,7 +4,7 @@
     <!-- the base path -->
     <property name="base-path" value="../../"/>
     <!-- the path to the referenced project -->
-    <property name="build-path" value="${base-path}/libs/java_depencies/batik/"/>
+    <property name="build-path" value="${base-path}/libs/java_dependencies/batik/"/>
     <!-- name of the plugin folder -->
     <property name="plugin-name" value="org.apache.xmlgraphics.batik" />
     <!-- path to the plugin folder -->

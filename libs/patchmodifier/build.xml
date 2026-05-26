@@ -15,7 +15,7 @@
         <pathelement path="."/>
         <pathelement location="../nmutils/dist/lib/nmutils.jar"/>
         <pathelement location="../jpatch/dist/lib/jpatch.jar"/>
-        <pathelement location="../java_depencies/commons-logging/commons-logging.jar"/>
+        <pathelement location="../java_dependencies/commons-logging/commons-logging.jar"/>
       </classpath>
     </javac>
   </target>

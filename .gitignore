@@ -1,3 +1,4 @@
+.DS_Store
 libs/*/build/
 libs/*/dist/
 nomad/osx-dist/

@@ -14,8 +14,8 @@
       <classpath>
         <pathelement path="."/>
         <pathelement location="../nmutils/dist/lib/nmutils.jar"/>
-        <pathelement location="../java_depencies/commons-logging/commons-logging.jar"/>
-        <pathelement location="../java_depencies/rhino/js.jar"/>
+        <pathelement location="../java_dependencies/commons-logging/commons-logging.jar"/>
+        <pathelement location="../java_dependencies/rhino/js.jar"/>
       </classpath>
     </javac>
   </target>
@@ -25,8 +25,8 @@
       <classpath>
         <pathelement path="."/>
         <pathelement location="../nmutils/dist/lib/nmutils.jar"/>
-        <pathelement location="../java_depencies/commons-logging/commons-logging.jar"/>
-        <pathelement location="../java_depencies/rhino/js.jar"/>
+        <pathelement location="../java_dependencies/commons-logging/commons-logging.jar"/>
+        <pathelement location="../java_dependencies/rhino/js.jar"/>
       </classpath>
 
     <fileset dir="src" defaultexcludes="yes">
