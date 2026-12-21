@@ -14,6 +14,7 @@
       <classpath>
         <pathelement path="."/>
         <pathelement location="../libs/jpf-boot.jar"/>
+        <pathelement location="../libs/jpf.jar"/>
       </classpath>
     </javac>
   </target>
