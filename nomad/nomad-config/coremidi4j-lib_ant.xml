@@ -36,7 +36,7 @@ No target specified.
     -->
     <target name="uninstall" description="uninstall coremidi4j libarary">
       <echo>uninstalling coremidi4j library</echo>
-      <echo>${target-path}/coremidi4j-1.2.jar</echo>
+      <echo>${target-path}/coremidi4j-1.6.jar</echo>
       <delete>
     	  <fileset dir="${target-path}" includes="coremidi4j*.jar"/>
       </delete>
