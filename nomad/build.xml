@@ -77,7 +77,7 @@ Note:
     		<fileset dir="${nomad-source}/libs">
 	            <include name="jpf-boot.jar"/>
 	            <include name="nomad-splash.jar"/>
-	            <include name="coremidi4j-1.2.jar"/>
+	            <include name="coremidi4j-1.6.jar"/>
     	    </fileset>
         </classpath>
     </java>
@@ -88,7 +88,8 @@ Note:
   	<jar destfile="${nomad-source}/nomad.jar">
   	    <manifest>
   	        <attribute name="Main-class" value="org.java.plugin.boot.Boot"/>
-  	        <attribute name="Class-Path" value="libs/nomad-splash.jar libs/jpf-boot.jar libs/coremidi4j-1.2.jar"/>
+  	        <attribute name="Class-Path" value="libs/nomad-splash.jar libs/jpf-boot.jar libs/coremidi4j-1.6.jar"/>
+  	        <attribute name="Enable-Native-Access" value="ALL-UNNAMED"/>
   	    </manifest>
   	</jar>
   </target>
@@ -233,6 +234,9 @@ Note:
   	  <fileset dir="${jardist}"/>
   	</copy>
 	<copy file="artwork/icns/nomad.icns" todir="${osxdist}/Contents/Resources/" />
+	<!-- copy does not keep the executable bit -->
+	<chmod file="${osxdist}/Contents/MacOS/Application Stub" perm="755" />
+	<chmod file="${osxdist}/Contents/Resources/Java/nomad.app.sh" perm="755" />
   </target>
 	
   <taskdef name="jarbundler"

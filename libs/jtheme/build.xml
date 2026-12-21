@@ -33,7 +33,6 @@
         <pathelement location="../java_depencies/batik/batik-xml.jar"/>
         <pathelement location="../java_depencies/batik/batik-ext.jar"/>
         <pathelement location="../java_depencies/batik/batik-gvt.jar"/>
-        <pathelement location="../java_depencies/batik/batik-rasterizer.jar"/>
       </classpath>
 	</javac>
 	<copy todir="${build}">
