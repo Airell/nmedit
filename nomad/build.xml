@@ -234,6 +234,9 @@ Note:
   	  <fileset dir="${jardist}"/>
   	</copy>
 	<copy file="artwork/icns/nomad.icns" todir="${osxdist}/Contents/Resources/" />
+	<!-- copy does not keep the executable bit -->
+	<chmod file="${osxdist}/Contents/MacOS/Application Stub" perm="755" />
+	<chmod file="${osxdist}/Contents/Resources/Java/nomad.app.sh" perm="755" />
   </target>
 	
   <taskdef name="jarbundler"
